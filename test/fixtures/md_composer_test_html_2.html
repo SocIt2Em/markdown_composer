@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Composer HTML Fixture Two - Operations Runbook</title>
+    <meta name="fixture-id" content="md_composer_test_html_2">
+    <meta name="category" content="operations">
+  </head>
+  <body data-fixture="md_composer_test_html_2">
+    <article data-source="html" data-status="published" data-owner-team="platform">
+      <h1>Operations Runbook</h1>
+      <p><span data-element="icon" data-role="icon" data-name="server-cog"></span> <span data-element="badge" data-role="badge">Runbook</span></p>
+      <p>Generated {{ system.currentDateTime | default: "during test execution" }} for {{ tenant.name | default: "Test Tenant" }}.</p>
+      <aside data-role="alert" data-severity="warning">Active incident in {{ incident.region | default: "eu-west" }}.</aside>
+
+      <section>
+        <h2>Status Summary</h2>
+        <p>This summary includes links to <a href="/status">status</a>, <a href="/incidents">incidents</a>, and <a href="/runbooks">runbooks</a>.</p>
+        <table>
+          <thead>
+            <tr><th>System</th><th>State</th><th>Severity</th><th>Runbook</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>API Gateway</td><td>online</td><td>success</td><td><a href="/runbooks/api-gateway">Gateway</a></td></tr>
+            <tr><td>Authentication Service</td><td>degraded</td><td>warning</td><td><a href="/runbooks/authentication">Auth</a></td></tr>
+            <tr><td>Storage CDN</td><td>offline</td><td>error</td><td><a href="/runbooks/storage-cdn">Storage</a></td></tr>
+          </tbody>
+        </table>
+        <section>
+          <h3>API Gateway</h3>
+          <p><span data-role="status" data-state="online">online</span></p>
+          <p>Edge proxy handling production traffic normally.</p>
+          <pre><code class="language-bash">curl -fsS https://status.example.test/api-gateway</code></pre>
+        </section>
+        <section>
+          <h3>Authentication Service</h3>
+          <p><span data-role="status" data-state="degraded">degraded</span></p>
+          <p>OAuth provider is degraded during key rotation.</p>
+          <blockquote>MFA remains enforced for owner and admin roles.</blockquote>
+        </section>
+        <section>
+          <h3>Storage CDN</h3>
+          <p><span data-role="status" data-state="offline">offline</span></p>
+          <p>EU-West upload path is offline. Cached reads continue from edge.</p>
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=640&amp;h=360&amp;fit=crop" alt="Storage incident map">
+          <p><a href="/runbooks/storage-cdn">Open storage dashboard</a></p>
+        </section>
+      </section>
+
+      <section>
+        <h2>Escalation Matrix</h2>
+        <table>
+          <tbody>
+            <tr><th>Severity</th><th>First Responder</th><th>Escalation</th><th>SLA</th></tr>
+            <tr><td>info</td><td>Support lead</td><td>Platform lead</td><td>1 business day</td></tr>
+            <tr><td>warning</td><td>On-call engineer</td><td>Incident commander</td><td>30 minutes</td></tr>
+            <tr><td>error</td><td>Incident commander</td><td>CTO</td><td>10 minutes</td></tr>
+          </tbody>
+        </table>
+        <section>
+          <h3>Communication Checklist</h3>
+          <ul>
+            <li>Post update in <a href="/channels/incidents">incident channel</a>.</li>
+            <li>Notify customer support.</li>
+            <li>Add timeline entry.</li>
+            <li>Confirm owner handoff.</li>
+          </ul>
+        </section>
+      </section>
+
+      <section>
+        <h2>Draft Cleanup</h2>
+        <section>
+          <h3>Draft H4 To Remove</h3>
+          <p>This H3 section contains an H4 child in the Markdown equivalent.</p>
+          <section>
+            <h4>Internal Debug Trace</h4>
+            <p>This child should be removable by heading_4_section target tests.</p>
+          </section>
+        </section>
+      </section>
+    </article>
+  </body>
+</html>

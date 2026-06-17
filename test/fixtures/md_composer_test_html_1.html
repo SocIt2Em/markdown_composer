@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Composer HTML Fixture One - Product Knowledge Base</title>
+    <meta name="fixture-id" content="md_composer_test_html_1">
+    <meta name="category" content="product">
+  </head>
+  <body data-fixture="md_composer_test_html_1">
+    <article data-source="html" data-status="published">
+      <h1>{{ tenant.name | default: "Acme Platform" }} Knowledge Base</h1>
+      <p><span data-element="badge" data-role="badge" class="badge badge-success">Published</span> <span data-element="icon" data-role="icon" data-name="book-open"></span></p>
+      <p>Welcome {{ user.firstName | default: "Editor" }}. This HTML fixture mirrors the Markdown product source.</p>
+      <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&amp;h=640&amp;fit=crop" alt="Knowledge base hero">
+
+      <section>
+        <h2>Overview</h2>
+        <p>This overview has <a href="/features/dashboard">a product link</a>, <code>composer.preview</code>, and visible badge text.</p>
+        <section>
+          <h3>What Composer Should See</h3>
+          <p>Composer should index this nested H3 section under Overview and keep the first paragraph when requested.</p>
+          <ul>
+            <li>The first bullet has a <a href="/docs/getting-started">relative link</a>.</li>
+            <li>The second bullet has an external <a href="https://support.example.test">support link</a>.</li>
+          </ul>
+        </section>
+        <section>
+          <h3>Draft Notes</h3>
+          <p><span data-element="badge" data-role="badge" class="badge badge-warning">Draft</span></p>
+          <p>This section is deliberately named Draft so tests can remove or filter it.</p>
+          <!-- composer: removeable draft comment -->
+        </section>
+      </section>
+
+      <section>
+        <h2>Feature Matrix</h2>
+        <table>
+          <thead>
+            <tr><th>Feature</th><th>Status</th><th>Owner</th><th>Link</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Dashboard</td><td>ready</td><td>Product</td><td><a href="/features/dashboard">Open</a></td></tr>
+            <tr><td>Automation</td><td>beta</td><td>Platform</td><td><a href="/features/automation">Open</a></td></tr>
+            <tr><td>Reporting</td><td>draft</td><td>Data</td><td><a href="/features/reporting">Open</a></td></tr>
+          </tbody>
+        </table>
+        <section>
+          <h3>Dashboard</h3>
+          <p><span data-element="icon" data-role="icon" data-name="layout-dashboard"></span> <span data-element="status" data-role="status" data-state="online">online</span></p>
+          <p>Dashboard cards should keep this heading, first paragraph, image, and CTA link when selected.</p>
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=640&amp;h=360&amp;fit=crop" alt="Dashboard card">
+          <p><a href="/features/dashboard">View dashboard</a></p>
+        </section>
+        <section>
+          <h3>Automation</h3>
+          <p><span data-element="icon" data-role="icon" data-name="workflow"></span> <span data-element="badge" data-role="badge">Beta</span></p>
+          <p>Automation has two paragraphs so Include tests can take first or last paragraph.</p>
+          <p>The second paragraph mentions API triggers, webhooks, retries, and scheduled jobs.</p>
+          <pre><code class="language-ruby">class AutomationRule
+  def enabled?
+    status == "active"
+  end
+end</code></pre>
+        </section>
+      </section>
+
+      <section>
+        <h2>Structured Data</h2>
+        <script type="application/json" data-role="data-block">
+          {"component":"knowledge_base","records":[{"id":"dashboard","status":"ready"},{"id":"automation","status":"beta"}]}
+        </script>
+      </section>
+    </article>
+  </body>
+</html>

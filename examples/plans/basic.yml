@@ -1,0 +1,20 @@
+output: markdown
+compose:
+  - source: current
+    select: h2_section[first:1]
+    include: all
+    action: set
+  - source:
+      type: explicit
+      key: guide
+    select: h2_section[first:1]
+    include: all
+    action: append
+transform:
+  - scope: output
+    transform: heading_numbers
+    mode: rebuild
+    options:
+      levels:
+        - h2
+      start: 1

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Composer HTML Fixture Three - Launch Page Content</title>
+    <meta name="fixture-id" content="md_composer_test_html_3">
+    <meta name="category" content="marketing">
+  </head>
+  <body data-fixture="md_composer_test_html_3">
+    <article data-source="html" data-status="draft">
+      <h1>{{ campaign.name | default: "Spring Launch" }} Launch</h1>
+      <p><span data-element="badge" data-role="badge" class="badge badge-warning">Draft</span> <span data-element="icon" data-role="icon" data-name="rocket"></span></p>
+      <p>Build a landing page from selected sections, cards, quotes, images, and CTA links.</p>
+
+      <section>
+        <h2>Hero</h2>
+        <aside data-role="alert" data-severity="info">This draft hero is used for Composer transform and replace tests.</aside>
+        <p>Ship faster with Markdown-first composition for {{ tenant.name | default: "modern teams" }}.</p>
+        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=1200&amp;h=640&amp;fit=crop" alt="Launch hero">
+        <p><a href="/signup">{{ campaign.cta | default: "Start free trial" }}</a></p>
+        <section>
+          <h3>Hero Metrics</h3>
+          <p><span data-role="progress" data-value="72">72%</span> <span data-role="radial" data-value="84">84%</span></p>
+          <table>
+            <tr><th>Metric</th><th>Value</th><th>Note</th></tr>
+            <tr><td>Activation</td><td>72%</td><td>Trial users completing setup</td></tr>
+            <tr><td>Retention</td><td>84%</td><td>Teams active after 30 days</td></tr>
+            <tr><td>Support SLA</td><td>98%</td><td>First response inside target</td></tr>
+          </table>
+        </section>
+      </section>
+
+      <section>
+        <h2>Product Cards</h2>
+        <section data-tag="featured">
+          <h3>Automation</h3>
+          <p><span data-element="icon" data-role="icon" data-name="workflow"></span> <span data-element="badge" data-tag="featured">Featured</span></p>
+          <p>Automate handoffs with triggers, approvals, and audit trails.</p>
+          <p><a href="/features/automation">Explore automation</a></p>
+        </section>
+        <section>
+          <h3>Analytics</h3>
+          <p><span data-element="icon" data-role="icon" data-name="bar-chart-3"></span> <span data-element="badge">Popular</span></p>
+          <p>Track adoption, conversion, and operational bottlenecks.</p>
+          <p><a href="/features/analytics">Explore analytics</a></p>
+        </section>
+        <section>
+          <h3>Collaboration</h3>
+          <p><span data-element="icon" data-role="icon" data-name="users"></span> <span data-element="badge">New</span></p>
+          <p>Bring comments, assignments, and approvals into one workspace.</p>
+          <p><a href="/features/collaboration">Explore collaboration</a></p>
+        </section>
+      </section>
+
+      <section>
+        <h2>Testimonials</h2>
+        <section>
+          <h3>Northwind School</h3>
+          <blockquote>Composer lets our team reuse approved content without copying and pasting.</blockquote>
+          <p><a href="/customers/northwind-school">Read story</a></p>
+        </section>
+        <section>
+          <h3>Contoso Health</h3>
+          <blockquote>We build policy pages, launch pages, and support content from the same source documents.</blockquote>
+          <p><a href="/customers/contoso-health">Read story</a></p>
+        </section>
+      </section>
+
+      <section>
+        <h2>Appendix</h2>
+        <section><h3>Remove Me Later</h3><p>This section exists for destructive target tests.</p></section>
+        <section><h3>Replace Me Later</h3><p>This section exists for replace tests.</p></section>
+      </section>
+    </article>
+  </body>
+</html>
