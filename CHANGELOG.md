@@ -5,7 +5,7 @@
 - Moved test fixtures into the gem so the public test suite is self-contained.
 - Added `bundle exec rake test` as the standard test entry point.
 - Added GitHub Actions CI for Ruby 3.1, 3.2, 3.3, and 3.4.
-- Updated public gem metadata for the standalone `trunk2twig/markdown_composer` repository.
+- Updated public gem metadata for the standalone `SocIt2Em/markdown_composer` repository.
 - Raised declared Ruby support to `>= 3.1` so the public support claim matches the CI matrix.
 - Documented the validation boundary between the core gem and host frameworks such as Rails.
 - Documented regex policy expectations for hosts exposing Composer configs to untrusted users.

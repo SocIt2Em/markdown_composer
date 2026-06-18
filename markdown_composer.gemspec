@@ -5,16 +5,16 @@ require_relative "lib/markdown_composer/version"
 Gem::Specification.new do |spec|
   spec.name = "markdown_composer"
   spec.version = MarkdownComposer::VERSION
-  spec.authors = [ "trunk2twig" ]
+  spec.authors = [ "SocIt2Em" ]
   spec.summary = "Headless Markdown composer for selecting and transforming document fragments"
   spec.description = "A pure Ruby, headless composition engine for Markdown-first workflows with best-effort HTML input and HTML output support."
-  spec.homepage = "https://github.com/trunk2twig/markdown_composer"
+  spec.homepage = "https://github.com/SocIt2Em/markdown_composer"
   spec.metadata = {
-    "source_code_uri" => "https://github.com/trunk2twig/markdown_composer",
-    "documentation_uri" => "https://github.com/trunk2twig/markdown_composer#readme",
-    "changelog_uri" => "https://github.com/trunk2twig/markdown_composer/blob/main/CHANGELOG.md",
-    "bug_tracker_uri" => "https://github.com/trunk2twig/markdown_composer/issues",
-    "github_repo" => "ssh://github.com/trunk2twig/markdown_composer",
+    "source_code_uri" => "https://github.com/SocIt2Em/markdown_composer",
+    "documentation_uri" => "https://github.com/SocIt2Em/markdown_composer#readme",
+    "changelog_uri" => "https://github.com/SocIt2Em/markdown_composer/blob/main/CHANGELOG.md",
+    "bug_tracker_uri" => "https://github.com/SocIt2Em/markdown_composer/issues",
+    "github_repo" => "ssh://github.com/SocIt2Em/markdown_composer",
     "allowed_push_host" => "https://rubygems.org",
     "rubygems_mfa_required" => "true"
   }

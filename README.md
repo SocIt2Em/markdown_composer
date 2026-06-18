@@ -37,16 +37,14 @@ From a Git repository before a RubyGems release:
 
 ```ruby
 # Gemfile
-gem "markdown_composer", git: "https://github.com/ORG/REPO.git"
+gem "markdown_composer", git: "https://github.com/SocIt2Em/markdown_composer.git"
 ```
 
-If the gemspec lives inside a monorepo, point Bundler at the gemspec:
+If installing from source before a RubyGems release, point Bundler at the standalone repository:
 
 ```ruby
 # Gemfile
-gem "markdown_composer",
-  git: "https://github.com/ORG/REPO.git",
-  glob: "gems/markdown_composer/markdown_composer.gemspec"
+gem "markdown_composer", git: "https://github.com/SocIt2Em/markdown_composer.git"
 ```
 
 ## Quick Start
