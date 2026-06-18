@@ -1,7 +1,7 @@
 PATH
   remote: .
   specs:
-    markdown_composer (0.7.0)
+    markdown_composer (0.7.1)
       commonmarker (>= 0.23.10, < 3)
       nokogiri (>= 1.13.10, < 2)
 

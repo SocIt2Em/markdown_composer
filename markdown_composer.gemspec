@@ -6,8 +6,8 @@ Gem::Specification.new do |spec|
   spec.name = "markdown_composer"
   spec.version = MarkdownComposer::VERSION
   spec.authors = [ "SocIt2Em" ]
-  spec.summary = "Headless Markdown composer for selecting and transforming document fragments"
-  spec.description = "A pure Ruby, headless composition engine for Markdown-first workflows with best-effort HTML input and HTML output support."
+  spec.summary = "Markdown filtering, composition, and transforms made simple for non-destructive multi-source docs"
+  spec.description = "Markdown filtering, composition, and transforms. Headless Ruby gem for non-destructive multi-source Markdown composition using human-readable multi-row plans. Select, include, compose, and transform fragments from multiple Markdown or HTML sources without changing the originals."
   spec.homepage = "https://github.com/SocIt2Em/markdown_composer"
   spec.metadata = {
     "source_code_uri" => "https://github.com/SocIt2Em/markdown_composer",

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.1 - 2026-06-18
+
+- Improved RubyGems metadata to foreground Markdown filtering, composition, transforms, multi-source docs, non-destructive source handling, and human-readable multi-row plans.
+
 ## 0.7.0 - 2026-05-14
 
 - Moved test fixtures into the gem so the public test suite is self-contained.
